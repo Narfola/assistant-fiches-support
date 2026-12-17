@@ -45,6 +45,8 @@ Heures de service ?
 
 **En tant que** responsable du support, **je veux** que les appel a l'outil IA soit surveiller et limiter, **afin de** limiter les erreur et les surcout éventuel limite 60000 tok.
 
+**En tant que** technicien, **je veux** être informé si un nom de fiche est déjà pris, **afin de** respecter de ne pas modifier ou supprimer une fiche existante.
+
 ## Critères d’acceptation
 
 **Étant donné** il y a 1 fiche correspondant a la recherche,<br>
@@ -70,6 +72,14 @@ Heures de service ?
 **Étant donné** une demande non comforme par un technicien (taille, nombre de requete),<br>
 **quand** le technicien effectue une recherche via l'agent IA,<br>
 **alors** le système retour une erreur avec les détails qui ne sont pas comforme.
+
+**Étant donné** une demande de création de fiche,<br>
+**quand** le nom est déjà utilisé ou le dossier est interdit,<br>
+**alors**  le système retourne un message d'erreur explicatif au technicien.
+
+**Étant donné** aucune fiche ne correspond à la recherche,<br>
+**quand** le technicien demande une fiche,<br>
+**alors** l'agent affiche un brouillon partiellement complété et le technicien peut le modifier avant validation finale.
 
 
 ## Objectifs d’accessibilité
